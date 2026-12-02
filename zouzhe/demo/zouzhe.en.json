@@ -1,0 +1,93 @@
+{
+ "slug": "tea-timer-demo-en",
+ "title": "Tea Timer · Home redesign",
+ "intro": "Your servant reworked the Tea Timer home today: the ring, the three presets, the Start button. Oolong and green tea shots, one tap recording, and two button styles awaiting your decree.",
+ "byline": "Demo memorial · all media are synthetic mock-ups",
+ "lang": "en",
+ "footer": "Roronoa & Haruka · From Raincove ♡",
+ "sections": [
+  {
+   "id": "home",
+   "title": "Home · oolong and green",
+   "nav": "Home",
+   "desc": "Ring centred, presets centred as a group, Start on the same centre line.",
+   "files": [
+    {
+     "file": "home-oolong.png",
+     "cap": "Oolong"
+    },
+    {
+     "file": "home-green.png",
+     "cap": "Green"
+    }
+   ],
+   "table": {
+    "head": [
+     "Item",
+     "Oolong",
+     "Green"
+    ],
+    "rows": [
+     [
+      "Water",
+      "95°C",
+      "80°C"
+     ],
+     [
+      "Time",
+      "3:00",
+      "2:00"
+     ],
+     [
+      "Side margins",
+      "equal",
+      "equal"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tap",
+   "title": "Tap Start · recording",
+   "nav": "Recording",
+   "desc": "Press Start, the ring begins to fill and the button turns into Pause. Three seconds, plays on tap.",
+   "files": [
+    {
+     "file": "tap-start.mp4",
+     "cap": "Oolong · tap Start"
+    }
+   ]
+  },
+  {
+   "id": "button",
+   "kind": "pick",
+   "title": "Start button · two styles",
+   "nav": "Button",
+   "desc": "A pill and a round one. Pick one.",
+   "files": [
+    {
+     "file": "start-pill.png",
+     "cap": "Pill"
+    },
+    {
+     "file": "start-round.png",
+     "cap": "Round"
+    }
+   ]
+  },
+  {
+   "id": "flow",
+   "title": "How this page travels",
+   "nav": "Flow",
+   "desc": "Notes are stored, not sent. One press of the button delivers the whole page.",
+   "tag": "Appendix",
+   "files": [
+    {
+     "file": "flow.png",
+     "cap": "agents → page → notes → submit → callback",
+     "wide": true
+    }
+   ]
+  }
+ ]
+}

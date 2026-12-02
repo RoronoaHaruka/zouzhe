@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zouzhe"
+version = "0.1.0"
+description = "奏折 Zouzhe: mobile-first human-in-the-loop review pages for AI agents, with one-shot async approval."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Roronoa & Haruka"}]
+keywords = ["human-in-the-loop", "review", "approval", "agents", "async approval"]
+dependencies = []
+
+[project.optional-dependencies]
+check = ["playwright"]
+
+[project.scripts]
+zouzhe = "zouzhe.cli:main"
+
+[tool.setuptools]
+packages = ["zouzhe"]
+
+[tool.setuptools.package-data]
+zouzhe = ["assets/*", "demo/*"]

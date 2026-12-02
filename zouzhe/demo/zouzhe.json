@@ -1,0 +1,93 @@
+{
+ "slug": "tea-timer-demo",
+ "title": "茶钟 · 首页改版",
+ "intro": "臣今日改了茶钟首页：计时环、三档茶、开始键。乌龙、绿茶各一张，点「开始」录了一段，开始键两种样式请圣裁。",
+ "byline": "演示折子 · 全部素材为合成示意图",
+ "lang": "zh",
+ "footer": "Roronoa & Haruka · From Raincove ♡",
+ "sections": [
+  {
+   "id": "home",
+   "title": "首页 · 乌龙与绿茶",
+   "nav": "首页",
+   "desc": "计时环居中，三档茶成组居中，开始键压在同一条中线上。",
+   "files": [
+    {
+     "file": "home-oolong.png",
+     "cap": "乌龙"
+    },
+    {
+     "file": "home-green.png",
+     "cap": "绿茶"
+    }
+   ],
+   "table": {
+    "head": [
+     "项",
+     "乌龙",
+     "绿茶"
+    ],
+    "rows": [
+     [
+      "水温",
+      "95°C",
+      "80°C"
+     ],
+     [
+      "时长",
+      "3:00",
+      "2:00"
+     ],
+     [
+      "左右边距",
+      "相等",
+      "相等"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tap",
+   "title": "点「开始」· 录屏",
+   "nav": "录屏",
+   "desc": "按下开始键，计时环开始走，按钮变成「Pause」。三秒，点开即播。",
+   "files": [
+    {
+     "file": "tap-start.mp4",
+     "cap": "乌龙 · 点开始"
+    }
+   ]
+  },
+  {
+   "id": "button",
+   "kind": "pick",
+   "title": "开始键 · 两种样式",
+   "nav": "开始键",
+   "desc": "胶囊和圆钮各做了一版，请挑一个。",
+   "files": [
+    {
+     "file": "start-pill.png",
+     "cap": "胶囊"
+    },
+    {
+     "file": "start-round.png",
+     "cap": "圆钮"
+    }
+   ]
+  },
+  {
+   "id": "flow",
+   "title": "这页折子怎么走",
+   "nav": "流程",
+   "desc": "朱批只存不推；按下「朕知道了」才一次呈上。",
+   "tag": "附图",
+   "files": [
+    {
+     "file": "flow.png",
+     "cap": "agents → 奏折 → 朱批 → 朕知道了 → 回调",
+     "wide": true
+    }
+   ]
+  }
+ ]
+}
